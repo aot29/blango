@@ -1,3 +1,11 @@
 from django.contrib import admin
+from blog.models import Tag, Post
 
 # Register your models here.
+admin.site.register(Tag)
+
+class PostAdmin(admin.ModelAdmin):
+  # update the slug (part of the URL) when the title is changed
+  prepopulated_fields = {'slug': ('title',)}
+
+admin.site.register(Post, PostAdmin)
