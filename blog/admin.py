@@ -7,5 +7,6 @@ admin.site.register(Tag)
 class PostAdmin(admin.ModelAdmin):
   # update the slug (part of the URL) when the title is changed
   prepopulated_fields = {'slug': ('title',)}
+  list_display = ['slug', 'published_at']
 
 admin.site.register(Post, PostAdmin)
