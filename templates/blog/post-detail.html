@@ -13,4 +13,10 @@
         {{ post.content|safe }}
     </div>
 {% endrow %}
+{% row %}
+    <div class="col">
+        {% recent_posts post %}
+    </div>
+{% endrow %}
+
 {% endblock %}
