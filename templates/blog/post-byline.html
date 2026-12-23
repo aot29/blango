@@ -1,1 +1,2 @@
-<small>By {{ post.author }} on {{ post.published_at|date:"M, d Y" }}</small>
+{% load blog_extra %}
+<small>By {% author_details_tag %} on {{ post.published_at|date:"M, d Y" }}</small>
